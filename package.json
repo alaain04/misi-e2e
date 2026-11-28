@@ -1,0 +1,13 @@
+{
+  "name": "h1-patch-bump",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "src/render.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "lodash": "4.17.11"
+  }
+}
